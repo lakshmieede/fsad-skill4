@@ -1,0 +1,19 @@
+package com.skill4.studentdi.main;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import com.skill4.studentdi.config.AppConfig;
+import com.skill4.studentdi.model.Student;
+
+public class AnnotationMain {
+
+    public static void main(String[] args) {
+
+        ApplicationContext context =
+                new AnnotationConfigApplicationContext(AppConfig.class);
+
+        Student s = context.getBean(Student.class);
+
+        System.out.println(s);
+    }
+}
